@@ -1,0 +1,77 @@
+===== A. 显示适配器拓扑 (Win32_VideoController) =====
+
+
+Name                        : Intel(R) HD Graphics P530
+CurrentHorizontalResolution : 1920
+CurrentVerticalResolution   : 1080
+CurrentRefreshRate          : 59
+VideoModeDescription        : 1920 x 1080 x 4294967296 colors
+PNPDeviceID                 : PCI\VEN_8086&DEV_191D&SUBSYS_191D8086&REV_06\3&11583659&0&10
+
+Name                        : AMD Radeon RX590 GME
+CurrentHorizontalResolution : 
+CurrentVerticalResolution   : 
+CurrentRefreshRate          : 
+VideoModeDescription        : 
+PNPDeviceID                 : PCI\VEN_1002&DEV_6FDF&SUBSYS_0B311002&REV_E7\4&21D16FD&0&0008
+
+
+
+===== B. PnP 显示器设备 (Monitor class) =====
+
+
+Status       : Unknown
+FriendlyName : Generic Monitor (2296W)
+InstanceId   : DISPLAY\AOC2296\1&8713BCA&0&UID0
+HardwareID   : {MONITOR\AOC2296}
+
+Status       : OK
+FriendlyName : Generic Monitor (2296W)
+InstanceId   : DISPLAY\AOC2296\4&179D4331&0&UID214571
+HardwareID   : {MONITOR\AOC2296}
+
+Status       : Unknown
+FriendlyName : Generic Monitor (2296W)
+InstanceId   : DISPLAY\AOC2296\4&179D4331&0&UID200195
+HardwareID   : {MONITOR\AOC2296}
+
+Status       : Unknown
+FriendlyName : Generic Monitor (TS35505)
+InstanceId   : DISPLAY\FME7210\4&179D4331&0&UID214571
+HardwareID   : {MONITOR\FME7210}
+
+Status       : Unknown
+FriendlyName : Generic Monitor
+InstanceId   : DISPLAY\DEFAULT_MONITOR\4&179D4331&0&UID200195
+HardwareID   : {MONITOR\Default_Monitor}
+
+Status       : Unknown
+FriendlyName : Generic Monitor
+InstanceId   : DISPLAY\DEFAULT_MONITOR\4&179D4331&0&UID200755
+HardwareID   : {MONITOR\Default_Monitor}
+
+
+
+===== C. 当前主显示适配器 (注册表 Session) =====
+===== D. 当前会话/桌面适配器 =====
+--- {51D6DB5D-CC84-11F1-89F1-00E04C016DAC} ---
+  Device Description: 
+  Installed Display Drivers: 
+  DriverDesc: Intel(R) HD Graphics P530
+--- {DEB039CC-B704-4F53-B43E-9DD4432FA2E9} ---
+  Device Description: 
+  Installed Display Drivers: 
+  DriverDesc: 
+===== E. 显示器 EDID 摘要 (注册表 Monitor) =====
+--- AOC2296 ---
+  Instance: 1&8713bca&0&UID0  DeviceDesc: @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+  Instance: 4&179d4331&0&UID200195  DeviceDesc: @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+  Instance: 4&179d4331&0&UID214571  DeviceDesc: @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+--- Default_Monitor ---
+  Instance: 4&179d4331&0&UID200195  DeviceDesc: @monitor.inf,%nonpnpmonitor.devicedesc%;Generic Non-PnP Monitor
+  Instance: 4&179d4331&0&UID200755  DeviceDesc: @monitor.inf,%nonpnpmonitor.devicedesc%;Generic Non-PnP Monitor
+--- FME7210 ---
+  Instance: 4&179d4331&0&UID214571  DeviceDesc: @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+===== F. 当前 D3D/适配器状态 (dxdiag 摘要) =====
+(dxdiag 未生成文件)
+===== DONE =====

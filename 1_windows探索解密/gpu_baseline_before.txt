@@ -1,0 +1,296 @@
+﻿
+
+Name           : Intel(R) HD Graphics P530
+PNPDeviceID    : PCI\VEN_8086&DEV_191D&SUBSYS_191D8086&REV_06\3&11583659&0&10
+Status         : OK
+VideoProcessor : Intel(R) HD Graphics Family
+DriverVersion  : 31.0.101.2111
+
+Name           : AMD Radeon RX590 GME
+PNPDeviceID    : PCI\VEN_1002&DEV_6FDF&SUBSYS_0B311002&REV_E7\4&21D16FD&0&0008
+Status         : OK
+VideoProcessor : AMD Radeon Graphics Processor (0x6FDF)
+DriverVersion  : 31.0.12027.9001
+
+
+
+
+
+Status                 : OK
+FriendlyName           : Intel(R) HD Graphics P530
+InstanceId             : PCI\VEN_8086&DEV_191D&SUBSYS_191D8086&REV_06\3&11583659&0&10
+Class                  : Display
+ConfigManagerErrorCode : CM_PROB_NONE
+
+Status                 : OK
+FriendlyName           : AMD Radeon RX590 GME
+InstanceId             : PCI\VEN_1002&DEV_6FDF&SUBSYS_0B311002&REV_E7\4&21D16FD&0&0008
+Class                  : Display
+ConfigManagerErrorCode : CM_PROB_NONE
+
+
+
+
+
+Name          : Intel(R) HD Graphics P530
+Problem       : 0
+ProblemStatus : 
+
+Name          : AMD Radeon RX590 GME
+Problem       : 0
+ProblemStatus : 
+
+
+
+
+ Status Name                             DisplayName                                                    StartType
+ ------ ----                             -----------                                                    ---------
+Stopped AarSvc_761b3                     Agent Activation Runtime_761b3                                    Manual
+Stopped ALG                              Application Layer Gateway Service                                 Manual
+Running AMD Crash Defender Service       AMD Crash Defender Service                                     Automatic
+Running AMD External Events Utility      AMD External Events Utility                                    Automatic
+Stopped AppIDSvc                         Application Identity                                              Manual
+Running Appinfo                          Application Information                                           Manual
+Stopped AppMgmt                          Application Management                                            Manual
+Running CertPropSvc                      Certificate Propagation                                           Manual
+Stopped COMSysApp                        COM+ System Application                                           Manual
+Stopped DeviceAssociationBrokerSvc_761b3 DeviceAssociationBroker_761b3                                     Manual
+Running DeviceAssociationService         Device Association Service                                        Manual
+Running DoSvc                            Delivery Optimization                                          Automatic
+Stopped EapHost                          Extensible Authentication Protocol                                Manual
+Stopped FDResPub                         Function Discovery Resource Publication                           Manual
+Stopped GoogleChromeElevationService     Google Chrome Elevation Service (GoogleChromeElevationService)    Manual
+Running KeyIso                           CNG Key Isolation                                                 Manual
+Running LanmanWorkstation                Workstation                                                    Automatic
+Stopped NaturalAuthentication            自然身份验证                                                            Manual
+Stopped PcaSvc                           Program Compatibility Assistant Service                         Disabled
+Stopped perceptionsimulation             Windows 感知模拟服务                                                    Manual
+Stopped PrintDeviceConfigurationService  打印设备配置服务                                                          Manual
+Stopped PrintNotify                      Printer Extensions and Notifications                              Manual
+Stopped ScDeviceEnum                     Smart Card Device Enumeration Service                             Manual
+Running SENS                             System Event Notification Service                              Automatic
+Running SessionEnv                       Remote Desktop Configuration                                      Manual
+Running ssh-agent                        OpenSSH Authentication Agent                                   Automatic
+Stopped UevAgentService                  User Experience Virtualization Service                          Disabled
+Stopped vmictimesync                     Hyper-V Time Synchronization Service                              Manual
+Running Winmgmt                          Windows Management Instrumentation                             Automatic
+Running WpnUserService_761b3             Windows Push Notifications User Service_761b3                  Automatic
+
+
+
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\svchost.exe with process id 9176 stopped the rem
+              oval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\system32\svchost.exe -k LocalService -s W32Time
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\AMD\AMD-Software-Installer\Bin64\AMDSoftwareInstaller.exe with pr
+              ocess id 9068 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\AMD\AMD-Software-Installer\BIN64\AMDSoftwareInstaller.exe" -CLEANAFTERINSTALL -
+              LAUNCHEDFROMNSIS 
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\smartscreen.exe with process id 9024 stopped the
+               removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\System32\smartscreen.exe -Embedding
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\taskhostw.exe with process id 8988 stopped the r
+              emoval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: taskhostw.exe $(Arg0)
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\dllhost.exe with process id 8916 stopped the rem
+              oval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\svchost.exe with process id 8848 stopped the rem
+              oval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p -s SSDPSRV
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n
+              1h2txyewy\StartMenuExperienceHost.exe with process id 8800 stopped the removal or ejection for the device
+               ACPI\PNP0A08\0.
+              Process command line: "C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Star
+              tMenuExperienceHost.exe" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Program Files\Google\Chrome\Application\chrome.exe with process i
+              d 8780 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Program Files\Google\Chrome\Application\chrome.exe" --type=renderer --video-cap
+              ture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1 --num-raster-threads=2 --enable-main-fram
+              e-before-activation --renderer-client-id=6 --launch-time-ticks=134762856 --metrics-shmem-handle=3388,i,17
+              228038096212359649,18134670901476593856,1572864 --field-trial-handle=1908,i,2327251774174253707,181198029
+              46046070177,262144 --variations-seed-version=20261102-010039.819000-production --pseudonymization-salt-ha
+              ndle=1920,i,4238055174831437956,8245729726862211317,4 --trace-process-track-uuid=3190708991934122588 --mo
+              jo-platform-channel-handle=3404 /prefetch:1
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad3
+              64e35_10.0.26100.1738_none_a5031b637767a4e7\TiWorker.exe with process id 8632 stopped the removal or ejec
+              tion for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.2610
+              0.1738_none_a5031b637767a4e7\TiWorker.exe -Embedding
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\svchost.exe with process id 8504 stopped the rem
+              oval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\system32\svchost.exe -k DcomLaunch -p -s DeviceInstall
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Users\a1\AppData\Local\StopUpdates10\SU10Guard.exe with process i
+              d 8300 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Users\a1\AppData\Local\StopUpdates10\SU10Guard.exe
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\ctfmon.exe with process id 8128 stopped the remo
+              val or ejection for the device ACPI\PNP0A08\0.
+              Process command line: /QuitInfo:000000000000027C;0000000000000280; 
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.
+              45\msedgewebview2.exe with process id 7892 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.45\msedgewebvi
+              ew2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-ty
+              pe=none --noerrdialogs --user-data-dir="C:\Users\a1\AppData\Local\com.ccswitch.desktop\EBWebView" --webvi
+              ew-exe-name=cc-switch.exe --webview-exe-version=4.0.23 --embedded-browser-webview=1 --embedded-browser-we
+              bview-dpi-awareness=2 --always-read-main-dll --metrics-shmem-handle=2008,i,5083875409339524007,1234437115
+              5099280243,524288 --field-trial-handle=1888,i,6185404119792207670,8123299504473339727,262144 --disable-fe
+              atures=msPdfOOUI,msSmartScreenProtection,msWebOOUI --variations-seed-version --pseudonymization-salt-hand
+              le=1896,i,3633081676302536790,18138766523079386810,4 --trace-process-track-uuid=3190708989122997041 --moj
+              o-platform-channel-handle=3052 /prefetch:11 /pfhostedapp:fd02ff9695da1e365b6a260caa1d5b55e21265f6
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.
+              45\msedgewebview2.exe with process id 7876 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.45\msedgewebvi
+              ew2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=zh-CN --service-sandbox-ty
+              pe=service --noerrdialogs --user-data-dir="C:\Users\a1\AppData\Local\com.ccswitch.desktop\EBWebView" --we
+              bview-exe-name=cc-switch.exe --webview-exe-version=4.0.23 --embedded-browser-webview=1 --embedded-browser
+              -webview-dpi-awareness=2 --always-read-main-dll --metrics-shmem-handle=2348,i,2093361062850865871,1652886
+              7012184501659,524288 --field-trial-handle=1888,i,6185404119792207670,8123299504473339727,262144 --disable
+              -features=msPdfOOUI,msSmartScreenProtection,msWebOOUI --variations-seed-version --pseudonymization-salt-h
+              andle=1896,i,3633081676302536790,18138766523079386810,4 --trace-process-track-uuid=3190708990060038890 --
+              mojo-platform-channel-handle=3060 /prefetch:13 /pfhostedapp:fd02ff9695da1e365b6a260caa1d5b55e21265f6
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\explorer.exe with process id 7668 stopped the removal or 
+              ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\explorer.exe /factory,{ceff45ee-c862-41de-aee2-a022c81eda92} -Embedding
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Text
+              InputHost.exe with process id 7660 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe"
+               -ServerName:InputApp.AppXk0k6mrh4r2q0ct33a9wgbez0x7v9cz5y.mca
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Program Files\Google\Chrome\Application\chrome.exe with process i
+              d 7396 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Program Files\Google\Chrome\Application\chrome.exe" 
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Program Files\Google\Chrome\Application\chrome.exe with process i
+              d 7348 stopped the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Program Files\Google\Chrome\Application\chrome.exe" --type=utility --utility-su
+              b-type=network.mojom.NetworkService --lang=zh-CN --service-sandbox-type=none --metrics-shmem-handle=2068,
+              i,9498362502481083043,13746797788184781937,524288 --field-trial-handle=1908,i,2327251774174253707,1811980
+              2946046070177,262144 --variations-seed-version=20261102-010039.819000-production --pseudonymization-salt-
+              handle=1920,i,4238055174831437956,8245729726862211317,4 --trace-process-track-uuid=3190708989122997041 --
+              mojo-platform-channel-handle=2216 /prefetch:11
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\svchost.exe with process id 7324 stopped the rem
+              oval or ejection for the device ACPI\PNP0A08\0.
+              Process command line: C:\Windows\system32\svchost.exe -k InvSvcGroup -p -s InventorySvc
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+TimeCreated : 2026/11/4 12:26:19
+Id          : 225
+Message     : The application \Device\HarddiskVolume2\Windows\System32\dxgiadaptercache.exe with process id 7316 stoppe
+              d the removal or ejection for the device ACPI\PNP0A08\0.
+              Process command line: "C:\Windows\system32\dxgiadaptercache.exe"
+              List of affected devices:
+              STORAGE\Volume\{cdebe7e3-ac5f-11f1-899a-806e6f6e6963}#0000000004100000
+              
+
+
+

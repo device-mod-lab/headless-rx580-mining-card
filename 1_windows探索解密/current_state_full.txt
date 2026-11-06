@@ -1,0 +1,46 @@
+﻿===== 当前系统完整状态快照 =====
+时间: 2026-11-04 17:30:20
+
+--- 1. 视频控制器 (CIM) ---
+Name=AMD Radeon RX590 GME | Status=Error | DriverVersion=31.0.12027.9001 | PNP=PCI\VEN_1002&DEV_6FDF&SUBSYS_0B311002&REV_E7\4&21D16FD&0&0008
+  VideoModeDesc=[] | VideoProcessor=AMD Radeon Graphics Processor (0x6FDF)
+
+--- 2. PnP 显示设备 ---
+Intel(R) HD Graphics P530 | Status=Unknown | Instance=PCI\VEN_8086&DEV_191D&SUBSYS_191D8086&REV_06\3&11583659&0&10
+AMD Radeon RX590 GME | Status=Error | Instance=PCI\VEN_1002&DEV_6FDF&SUBSYS_0B311002&REV_E7\4&21D16FD&0&0008
+
+--- 3. RX590 问题详情 ---
+Problem=CM_PROB_FAILED_POST_START | Desc=
+ProblemCode=43
+ProblemStatus=0x00000000
+
+--- 4. amdwddmg 服务 ---
+Status=Running StartType=Manual
+ImagePath=\SystemRoot\System32\DriverStore\FileRepository\u0390451.inf_amd64_39377efdd62734d1\B390182\amdkmdag.sys Start=3 Type=1
+
+--- 5. Display 类注册表 0000 ---
+DriverDesc=AMD Radeon RX590 GME | DriverDate=3-30-2023 | MatchingDeviceId=PCI\VEN_1002&DEV_6FDF&REV_E7
+HardwareInformation.qwMemorySize=8589934592
+Problem= | ConfigFlags=
+
+--- 6. 事件日志 (Display/AMD 相关, 最近2天) ---
+[11/04/2026 16:13:33] Microsoft-Windows-Kernel-General Id=16
+   已经清除配置单元 \??\C:\ProgramData\Microsoft\Provisioning\Microsoft-Desktop-Provisioning-Sequence.dat 中的访问历史记录，更新 0 个项并创建 0 个已修改的页面。
+[11/04/2026 16:02:48] Microsoft-Windows-UserModePowerService Id=12
+   进程 C:\Windows\System32\DriverStore\FileRepository\u0390451.inf_amd64_39377efdd62734d1\B390182\atieclxx.exe (进程 ID: 2532)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb
+[11/04/2026 16:02:38] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 3 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 45 最低限制百分比: 5
+[11/04/2026 16:02:38] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 2 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 45 最低限制百分比: 5
+[11/04/2026 16:02:38] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 1 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 45 最低限制百分比: 5
+[11/04/2026 16:02:38] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 0 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 40 最低限制百分比: 5
+[11/04/2026 16:02:21] Microsoft-Windows-Hyper-V-VmSwitch Id=277
+   vmswitch.sys 版本 26100.amd64.ge_release_svc_prod1，调试 false，正式 true，1 1
+[11/04/2026 15:56:18] Microsoft-Windows-UserModePowerService Id=12
+   进程 C:\Windows\System32\DriverStore\FileRepository\u0390451.inf_amd64_39377efdd62734d1\B390182\atieclxx.exe (进程 ID: 2588)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb
+[11/04/2026 15:55:58] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 3 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 45 最低限制百分比: 5
+[11/04/2026 15:55:58] Microsoft-Windows-Kernel-Processor-Power Id=55
+   组 0 中的处理器 2 显示下列电源管理功能:  空闲状态类型: ACPI Idle (C) States (1 状态)  性能状态类型: ACPI Collaborative Processor Performance Control 标称频率(MHz): 1992 最佳性能百分比: 150 最低性能百分比: 45 最低限制百分比: 5
